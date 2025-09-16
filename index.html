@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cuaca</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-wrapper">
+        <div id="welcome-screen">
+            <h2>Aplikasi Cuaca</h2>
+            <p>Masukkan nama kota di atas untuk melihat prakiraan cuaca terkini.</p>
+            </div>
+        <header class="search-bar">
+            <input type="text" id="city-input" placeholder="Cari kota (contoh: Jakarta)">
+            <button id="search-button">Cari</button>
+        </header>
+
+        <p id="error-message" class="message error-message"></p>
+        <div id="loading-message" class="message loading-message">Memuat data...</div>
+
+        <div id="weather-dashboard" class="hidden">
+            <div class="main-panel">
+                <div class="card current-weather-card">
+                    <h2 id="city-name"></h2>
+                    <p class="time-info">Sekarang: <span id="current-time"></span></p>
+                    <div class="temp-section">
+                        <img id="weather-icon" src="" alt="Ikon Cuaca">
+                        <p id="temperature"></p>
+                    </div>
+                    <p id="weather-description"></p>
+                </div>
+
+                <div class="card hourly-forecast-card">
+                    <h3>Prakiraan Per Jam</h3>
+                    <div id="hourly-list" class="hourly-list">
+                        </div>
+                </div>
+
+            </div>
+
+            <div class="side-panel">
+                <div class="card details-card">
+                    <h3>Detail Cuaca</h3>
+                    <div class="details-grid">
+                        <div class="detail-item">
+                            <span class="detail-label">Terasa Seperti</span>
+                            <span id="feels-like" class="detail-value"></span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">Kecepatan Angin</span>
+                            <span id="wind-speed" class="detail-value"></span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">Kelembaban</span>
+                            <span id="humidity" class="detail-value"></span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">Tekanan Udara</span>
+                            <span id="pressure" class="detail-value"></span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">Visibilitas</span>
+                            <span id="visibility" class="detail-value"></span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">Indeks UV</span>
+                            <span id="uv-index" class="detail-value">N/A</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card daily-forecast-card">
+                    <h3>Prakiraan 5 Hari</h3>
+                    <div id="daily-list" class="daily-list">
+                        </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
